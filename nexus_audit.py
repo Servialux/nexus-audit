@@ -224,7 +224,7 @@ def ask(label, default="", options=None):
 def banner():
     say()
     say(ink("  ◈   ", MINT) + ink("N E X U S   /   A U D I T", "1") + ink(f"    v{__version__}", BLUE))
-    say(ink("      Artifact integrity    ", DIM) + ink("by Alexandre AMBIEHL", "1") + ink("  /  Nestate"))
+    say(ink("      Artifact integrity    ", DIM) + ink(" ", "1") + ink("  /  Nestate"))
     say(ink("─" * width(), DIM))
 
 
